@@ -1,100 +1,157 @@
-# Frontend Mentor - Product list with cart
+# 🍰 Polos Hermanos Foods - Dessert Shop
 
-![Design preview for the Product list with cart coding challenge](./preview.jpg)
+A beautiful, fully functional e-commerce shopping cart for a dessert shop. Built with vanilla JavaScript, HTML, and CSS as part of my frontend development learning journey.
 
-## Welcome! 👋
+![Project Preview](./assets/images/preview.png) 
 
-Thanks for checking out this front-end coding challenge.
+## 🌟 Features
 
-[Frontend Mentor](https://www.frontendmentor.io) challenges help you improve your coding skills by building realistic projects.
+- ✨ Dynamic Shopping Cart - Add/remove items with real-time updates
+- 🔢 Quantity Controls - Increment/decrement item quantities inline
+- 💰 Live Price Calculation - Cart total updates automatically
+- 📱 Fully Responsive - Works seamlessly on desktop, tablet, and mobile
+- 🎨 Modern UI - Clean, intuitive interface with smooth interactions
+- ✅ Order Confirmation Modal - Review orders before checkout
+- 🌍 Carbon-Neutral Badge - Eco-friendly delivery indicator
 
-**To do this challenge, you need a good understanding of HTML, CSS and JavaScript.**
+## 🚀 Demo
 
-## The challenge
+[Live Demo](https://ChrisMike10.github.io/Polos-Hermanos-Foods)
 
-Your challenge is to build out this product list project that includes a functional cart and get it looking as close to the design as possible.
+## 📸 Screenshots
+![photo_2025-12-05 22 20 30](https://github.com/user-attachments/assets/6a177471-4ddf-4551-88c2-9ffd2bbdeef7)
 
-You can use any tools you like to help you complete the challenge. So, if you have something you'd like to practice, feel free to give it a go.
 
-We provide the data for the products in a local `data.json` file. So you can use that to populate the UI dynamically if you choose.
 
-Your users should be able to: 
+### Desktop View
+![Desktop View](./assets/images/desktop-view.png)
 
-- Add items to the cart and remove them
-- Increase/decrease the number of items in the cart
-- See an order confirmation modal when they click "Confirm Order"
-- Reset their selections when they click "Start New Order"
-- View the optimal layout for the interface depending on their device's screen size
-- See hover and focus states for all interactive elements on the page
+### Mobile View
+![Mobile View](./assets/images/mobile-view.png)
 
-Want some support on the challenge? [Join our community](https://www.frontendmentor.io/community) and ask questions in the **#help** channel.
+### Order Confirmation
+![Order Modal](./assets/images/order-modal.png)
 
-## Where to find everything
+## 🛠️ Technologies Used
 
-Your task is to build out the project to the designs inside the `/design` folder. You will find both a mobile and a desktop version of the design. 
+- HTML5 - Semantic markup
+- CSS3 - Custom styling with Flexbox and Grid
+- JavaScript (ES5) - DOM manipulation and event handling
+- Git & GitHub - Version control
 
-The designs are in JPG static format. Using JPGs will mean that you'll need to use your best judgment for styles such as `font-size`, `padding` and `margin`. 
+## 📋 Prerequisites
 
-If you would like the Figma design file to gain experience using professional tools and build more accurate projects faster, you can [subscribe as a PRO member](https://www.frontendmentor.io/pro).
+No dependencies required! Just a modern web browser.
 
-All the required assets for this project are in the `/assets` folder. The images are already exported for the correct screen size and optimized.
+## 🏃‍♂️ Getting Started
 
-We also include variable and static font files for the required fonts for this project. You can choose to either link to Google Fonts or use the local font files to host the fonts yourself. Note that we've removed the static font files for the font weights that aren't needed for this project.
+1. Clone the repository
+   ```bash
+   git clone https://github.com/your-username/polos-hermanos-foods.git
+   ```
 
-There is also a `style-guide.md` file containing the information you'll need, such as color palette and fonts.
+2. Navigate to the project folder
+   ```bash
+   cd polos-hermanos-foods
+   ```
 
-## Building your project
+3. Open in your browser
+   ```bash
+   # Simply open index.html in your browser
+   # Or use VS Code Live Server extension
+   ```
 
-Feel free to use any workflow that you feel comfortable with. Below is a suggested process, but do not feel like you need to follow these steps:
+## 📁 Project Structure
 
-1. Initialize your project as a public repository on [GitHub](https://github.com/). Creating a repo will make it easier to share your code with the community if you need help. If you're not sure how to do this, [have a read-through of this Try Git resource](https://try.github.io/).
-2. Configure your repository to publish your code to a web address. This will also be useful if you need some help during a challenge as you can share the URL for your project with your repo URL. There are a number of ways to do this, and we provide some recommendations below.
-3. Look through the designs to start planning out how you'll tackle the project. This step is crucial to help you think ahead for CSS classes to create reusable styles.
-4. Before adding any styles, structure your content with HTML. Writing your HTML first can help focus your attention on creating well-structured content.
-5. Write out the base styles for your project, including general content styles, such as `font-family` and `font-size`.
-6. Start adding styles to the top of the page and work down. Only move on to the next section once you're happy you've completed the area you're working on.
+```
+polos-hermanos-foods/
+│
+├── assets/
+│   └── images/           # Product images and icons
+├── index.html            # Main HTML file
+├── style.css             # Styles
+├── script.js             # JavaScript functionality
+└── README.md             # You are here!
+```
 
-## Deploying your project
+## 🎯 How It Works
 
-As mentioned above, there are many ways to host your project for free. Our recommend hosts are:
+### Adding Items to Cart
+1. Click "Add to Cart" button on any product
+2. Quantity selector appears with increment/decrement controls
+3. Cart updates automatically with item details and price
 
-- [GitHub Pages](https://pages.github.com/)
-- [Vercel](https://vercel.com/)
-- [Netlify](https://www.netlify.com/)
+### Managing Cart
+- Increase quantity: Click the `+` button
+- Decrease quantity: Click the `-` button
+- Remove item: Click the `×` icon or decrease to 0
 
-You can host your site using one of these solutions or any of our other trusted providers. [Read more about our recommended and trusted hosts](https://medium.com/frontend-mentor/frontend-mentor-trusted-hosting-providers-bf000dfebe).
+### Checkout
+1. Review items in the cart sidebar
+2. Click "Confirm Order"
+3. Modal appears showing order summary
+4. Click "Start New Order" to reset
 
-## Create a custom `README.md`
+## 🔮 Upcoming Features
 
-We strongly recommend overwriting this `README.md` with a custom one. We've provided a template inside the [`README-template.md`](./README-template.md) file in this starter code.
+- [ ] Product search and filtering
+- [ ] Save cart to localStorage
+- [ ] Promo code functionality
+- [ ] Dark mode toggle
+- [ ] Checkout form with validation
+- [ ] Order history tracking
+- [ ] Product ratings and reviews
+- [ ] Favorites/wishlist
 
-The template provides a guide for what to add. A custom `README` will help you explain your project and reflect on your learnings. Please feel free to edit our template as much as you like.
+## 🐛 Known Issues
 
-Once you've added your information to the template, delete this file and rename the `README-template.md` file to `README.md`. That will make it show up as your repository's README file.
+- None currently! 🎉
 
-## Submitting your solution
+## 📚 What I Learned
 
-Submit your solution on the platform for the rest of the community to see. Follow our ["Complete guide to submitting solutions"](https://medium.com/frontend-mentor/a-complete-guide-to-submitting-solutions-on-frontend-mentor-ac6384162248) for tips on how to do this.
+This project helped me understand:
+- DOM manipulation and event delegation
+- Dynamic content creation with JavaScript
+- Managing application state
+- Responsive design principles
+- CSS Grid and Flexbox layouts
+- Working with arrays and objects
+- Git workflow and version control
 
-Remember, if you're looking for feedback on your solution, be sure to ask questions when submitting it. The more specific and detailed you are with your questions, the higher the chance you'll get valuable feedback from the community.
+## 🤝 Contributing
 
-## Sharing your solution
+This is a learning project, but suggestions are welcome! Feel free to:
+1. Fork the repository
+2. Create a feature branch (`git checkout -b feature/AmazingFeature`)
+3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
+4. Push to the branch (`git push origin feature/AmazingFeature`)
+5. Open a Pull Request
 
-There are multiple places you can share your solution:
+## 📝 License
 
-1. Share your solution page in the **#finished-projects** channel of our [community](https://www.frontendmentor.io/community). 
-2. Tweet [@frontendmentor](https://twitter.com/frontendmentor) and mention **@frontendmentor**, including the repo and live URLs in the tweet. We'd love to take a look at what you've built and help share it around.
-3. Share your solution on other social channels like LinkedIn.
-4. Blog about your experience building your project. Writing about your workflow, technical choices, and talking through your code is a brilliant way to reinforce what you've learned. Great platforms to write on are [dev.to](https://dev.to/), [Hashnode](https://hashnode.com/), and [CodeNewbie](https://community.codenewbie.org/).
+This project is open source and available under the [MIT License](LICENSE).
 
-We provide templates to help you share your solution once you've submitted it on the platform. Please do edit them and include specific questions when you're looking for feedback. 
+## 👨‍💻 Author
 
-The more specific you are with your questions the more likely it is that another member of the community will give you feedback.
+Mike Awoyemi
+- GitHub: [@your-username](https://github.com/ChrisMike10)
+- Twitter: [@your-handle](https://twitter.com/mikeawoyemi)
 
-## Got feedback for us?
+## 🙏 Acknowledgments
 
-We love receiving feedback! We're always looking to improve our challenges and our platform. So if you have anything you'd like to mention, please email hi[at]frontendmentor[dot]io.
+- Design inspiration from [Frontend Mentor](https://www.frontendmentor.io)
+- Icons from the project assets
+- Learning resources from [MDN Web Docs](https://developer.mozilla.org)
 
-This challenge is completely free. Please share it with anyone who will find it useful for practice.
+## 📞 Contact
 
-**Have fun building!** 🚀
+Have questions or suggestions? Feel free to reach out!
+
+- Email: awoyemimike5@gmail.com
+- Open an issue: [Issues Page](https://github.com/your-username/polos-hermanos-foods/issues)
+
+---
+
+⭐ If you found this project helpful, please give it a star on GitHub!
+
+**Happy Coding!** 🚀
